@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Lexus_RZ"
+
+generations:
+  - name: "First Generation (XEBM15)"
+    start_year: 2023
+    end_year: null
+    description: "Battery-electric crossover on Toyota's e-TNGA platform, shared with the bZ4X and Subaru Solterra. Dual-motor DIRECT4 all-wheel drive and a 71.4 kWh battery."
