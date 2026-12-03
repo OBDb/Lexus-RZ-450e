@@ -1,0 +1,22 @@
+command_id: 7D2.7DA.220103|fc=1
+test_cases:
+- expected_values:
+    RZ_ODO_7D2_RAW: 7156
+    RZ_ODO_7D2_UNIT: MI
+  response: 7DA0762010302001BF4
+- expected_values:
+    RZ_ODO_7D2_RAW: 9849
+    RZ_ODO_7D2_UNIT: MI
+  response: 7DA0762010302002679
+- expected_values:
+    RZ_ODO_7D2_RAW: 12031
+    RZ_ODO_7D2_UNIT: MI
+  response: 7DA0762010302002EFF
+- expected_values:
+    RZ_ODO_7D2_RAW: 12032
+    RZ_ODO_7D2_UNIT: MI
+  response: 7DA0762010302002F00
+- expected_values:
+    RZ_ODO_7D2_RAW: 12846
+    RZ_ODO_7D2_UNIT: MI
+  response: 7DA076201030200322E
