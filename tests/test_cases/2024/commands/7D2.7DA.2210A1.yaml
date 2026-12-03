@@ -1,0 +1,56 @@
+command_id: 7D2.7DA.2210A1
+test_cases:
+- expected_values:
+    RZ_RPM: -90
+    RZ_TQ: -11.5
+  response: |-
+    7DA100C6210A17FA67F
+    7DA21BC02007FA40400
+- expected_values:
+    RZ_RPM: 0
+    RZ_TQ: 0
+  response: |-
+    7DA100C6210A1800080
+    7DA2100020080000400
+- expected_values:
+    RZ_RPM: 676
+    RZ_TQ: 49
+  response: |-
+    7DA100C6210A182A481
+    7DA2190020081880400
+- expected_values:
+    RZ_RPM: 1025
+    RZ_TQ: -0.625
+  response: |-
+    7DA100C6210A184017F
+    7DA21FA02007FFB0400
+- expected_values:
+    RZ_RPM: 1534
+    RZ_TQ: 56
+  response: |-
+    7DA100C6210A185FE81
+    7DA21C5020081C00400
+- expected_values:
+    RZ_RPM: 3318
+    RZ_TQ: 21.375
+  response: |-
+    7DA100C6210A18CF680
+    7DA219F020080AB0400
+- expected_values:
+    RZ_RPM: 4069
+    RZ_TQ: 29.375
+  response: |-
+    7DA100C6210A18FE580
+    7DA21E60A0380EB0400
+- expected_values:
+    RZ_RPM: 6440
+    RZ_TQ: 13
+  response: |-
+    7DA100C6210A1992880
+    7DA21640A0380680400
+- expected_values:
+    RZ_RPM: 6517
+    RZ_TQ: 5.875
+  response: |-
+    7DA100C6210A1997580
+    7DA21220A03802F0400

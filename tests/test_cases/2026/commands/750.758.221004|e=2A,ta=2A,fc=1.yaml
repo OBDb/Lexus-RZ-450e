@@ -1,0 +1,26 @@
+command_id: 750.758.221004|e=2A,ta=2A,fc=1
+test_cases:
+- expected_values:
+    RZ_TT_1: 16
+    RZ_TT_2: 15
+    RZ_TT_3: 15
+    RZ_TT_4: 15
+  response: |-
+    7582A10086210043837
+    7582A21373700000000
+- expected_values:
+    RZ_TT_1: 16
+    RZ_TT_2: 15
+    RZ_TT_3: 15
+    RZ_TT_4: 16
+  response: |-
+    7582A10086210043837
+    7582A21373800000000
+- expected_values:
+    RZ_TT_1: 16
+    RZ_TT_2: 16
+    RZ_TT_3: 15
+    RZ_TT_4: 16
+  response: |-
+    7582A10086210043838
+    7582A21373800000000

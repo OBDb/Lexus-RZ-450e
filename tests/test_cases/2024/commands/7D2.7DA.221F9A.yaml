@@ -1,0 +1,50 @@
+command_id: 7D2.7DA.221F9A
+test_cases:
+- expected_values:
+    RZ_HVBAT_C: 27.2
+    RZ_HVBAT_V: 389
+  response: |-
+    7DA1009621F9A0E0061
+    7DA2140011000000000
+- expected_values:
+    RZ_HVBAT_C: 0.1
+    RZ_HVBAT_V: 390
+  response: |-
+    7DA1009621F9A0E0061
+    7DA2180000100000000
+- expected_values:
+    RZ_HVBAT_C: -7.2
+    RZ_HVBAT_V: 390
+  response: |-
+    7DA1009621F9A0E0061
+    7DA2180FFB800000000
+- expected_values:
+    RZ_HVBAT_C: 3.4
+    RZ_HVBAT_V: 391
+  response: |-
+    7DA1009621F9A0E0061
+    7DA21C0002200000000
+- expected_values:
+    RZ_HVBAT_C: 48.9
+    RZ_HVBAT_V: 392
+  response: |-
+    7DA1009621F9A0E0062
+    7DA210001E900000000
+- expected_values:
+    RZ_HVBAT_C: 59.1
+    RZ_HVBAT_V: 393
+  response: |-
+    7DA1009621F9A0E0062
+    7DA2140024F00000000
+- expected_values:
+    RZ_HVBAT_C: -6.5
+    RZ_HVBAT_V: 396
+  response: |-
+    7DA1009621F9A0E0063
+    7DA2100FFBF00000000
+- expected_values:
+    RZ_HVBAT_C: -1
+    RZ_HVBAT_V: 396
+  response: |-
+    7DA1009621F9A0E0063
+    7DA2100FFF600000000

@@ -1,0 +1,23 @@
+command_id: 7D2.7DA.2215F8
+test_cases:
+- expected_values:
+    RZ_12V_T: 5.9
+  response: 7DA056215F801CB
+- expected_values:
+    RZ_12V_T: 6
+  response: 7DA056215F801CC
+- expected_values:
+    RZ_12V_T: 6.6
+  response: 7DA056215F801D2
+- expected_values:
+    RZ_12V_T: 8.9
+  response: 7DA056215F801E9
+- expected_values:
+    RZ_12V_T: 9.4
+  response: 7DA056215F801EE
+- expected_values:
+    RZ_12V_T: 14.1
+  response: 7DA056215F8021D
+- expected_values:
+    RZ_12V_T: 14.4
+  response: 7DA056215F80220
