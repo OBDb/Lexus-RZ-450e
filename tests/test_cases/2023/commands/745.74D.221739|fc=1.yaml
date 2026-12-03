@@ -1,0 +1,8 @@
+command_id: 745.74D.221739|fc=1
+test_cases:
+- expected_values:
+    RZ_HVBAT_SOC_DISPLAY: 30
+  response: 74D046217391E
+- expected_values:
+    RZ_HVBAT_SOC_DISPLAY: 100
+  response: 74D0462173964

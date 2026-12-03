@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.22182A
+test_cases:
+- expected_values:
+    RZ_HVBAT_MIN_T: 2
+  response: 7DA0562182A3400
+- expected_values:
+    RZ_HVBAT_MIN_T: 33
+  response: 7DA0562182A5300

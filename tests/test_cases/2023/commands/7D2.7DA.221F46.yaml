@@ -1,0 +1,20 @@
+command_id: 7D2.7DA.221F46
+test_cases:
+- expected_values:
+    RZ_AAT: null
+  response: 7DA04621F4600
+- expected_values:
+    RZ_AAT: 11
+  response: 7DA04621F4633
+- expected_values:
+    RZ_AAT: 12
+  response: 7DA04621F4634
+- expected_values:
+    RZ_AAT: 22
+  response: 7DA04621F463E
+- expected_values:
+    RZ_AAT: 24
+  response: 7DA04621F4640
+- expected_values:
+    RZ_AAT: 34
+  response: 7DA04621F464A

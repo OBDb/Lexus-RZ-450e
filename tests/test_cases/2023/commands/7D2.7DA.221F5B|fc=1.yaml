@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.221F5B|fc=1
+test_cases:
+- expected_values:
+    RZ_HVBAT_SOC: 32.54902
+  response: 7DA04621F5B53
+- expected_values:
+    RZ_HVBAT_SOC: 95.29412
+  response: 7DA04621F5BF3

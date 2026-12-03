@@ -1,0 +1,18 @@
+command_id: 7D2.7DA.22106C|fc=1
+test_cases:
+- expected_values:
+    RZ_HVBAT_SOC_MAX: 0
+    RZ_HVBAT_SOC_MIN: 0
+  response: 7DA0662106C000000
+- expected_values:
+    RZ_HVBAT_SOC_MAX: 46
+    RZ_HVBAT_SOC_MIN: 30.5
+  response: 7DA0662106C3D5C3D
+- expected_values:
+    RZ_HVBAT_SOC_MAX: 94.5
+    RZ_HVBAT_SOC_MIN: 94
+  response: 7DA0662106CBDBDBC
+- expected_values:
+    RZ_HVBAT_SOC_MAX: 95
+    RZ_HVBAT_SOC_MIN: 82
+  response: 7DA0662106CBEBEA4

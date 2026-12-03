@@ -1,0 +1,87 @@
+command_id: 750.758.221005|e=2A,ta=2A,fc=1
+test_cases:
+- expected_values:
+    RZ_TP_1: null
+    RZ_TP_2: null
+    RZ_TP_3: null
+    RZ_TP_4: null
+  response: |-
+    7582A100D6210050000
+    7582A21000000000000
+    7582A22000000000000
+- expected_values:
+    RZ_TP_4: 39.15152
+  response: |-
+    7582A100D6210050000
+    7582A210000000000B9
+    7582A22000000000000
+- expected_values:
+    RZ_TP_2: 34.78788
+    RZ_TP_3: 34.30303
+  response: |-
+    7582A100D6210050000
+    7582A2100A700A50000
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 35.51515
+    RZ_TP_2: 36.48485
+    RZ_TP_3: 36
+    RZ_TP_4: 36.72727
+  response: |-
+    7582A100D62100500AA
+    7582A2100AE00AC00AF
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 35.51515
+    RZ_TP_2: 36.72727
+    RZ_TP_3: 35.51515
+    RZ_TP_4: 36.48485
+  response: |-
+    7582A100D62100500AA
+    7582A2100AF00AA00AE
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 36
+    RZ_TP_2: 36.72727
+    RZ_TP_3: 36.72727
+    RZ_TP_4: 36.9697
+  response: |-
+    7582A100D62100500AC
+    7582A2100AF00AF00B0
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 39.39394
+    RZ_TP_2: 40.36364
+    RZ_TP_3: 39.87879
+    RZ_TP_4: 40.84848
+  response: |-
+    7582A100D62100500BA
+    7582A2100BE00BC00C0
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 40.12121
+    RZ_TP_2: 40.84848
+    RZ_TP_3: 40.36364
+    RZ_TP_4: 41.09091
+  response: |-
+    7582A100D62100500BD
+    7582A2100C000BE00C1
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 40.36364
+    RZ_TP_2: 40.84848
+    RZ_TP_3: 40.84848
+    RZ_TP_4: 41.09091
+  response: |-
+    7582A100D62100500BE
+    7582A2100C000C000C1
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 40.60606
+    RZ_TP_2: 41.09091
+    RZ_TP_3: 40.84848
+    RZ_TP_4: 41.33333
+  response: |-
+    7582A100D62100500BF
+    7582A2100C100C000C2
+    7582A22000000000000

@@ -1,0 +1,86 @@
+command_id: 7D2.7DA.2210A1
+test_cases:
+- expected_values:
+    RZ_RPM: -648
+    RZ_TQ: 3.875
+  response: |-
+    7DA100C6210A17D7880
+    7DA21130200801F0400
+- expected_values:
+    RZ_RPM: -323
+    RZ_TQ: -9.375
+  response: |-
+    7DA100C6210A17EBD7F
+    7DA21BD02007FB50400
+- expected_values:
+    RZ_RPM: -19
+    RZ_TQ: -1.375
+  response: |-
+    7DA100C6210A17FED80
+    7DA210102007FF50400
+- expected_values:
+    RZ_RPM: -16
+    RZ_TQ: -0.625
+  response: |-
+    7DA100C6210A17FF080
+    7DA210002007FFB0400
+- expected_values:
+    RZ_RPM: -1
+    RZ_TQ: -0.125
+  response: |-
+    7DA100C6210A17FFF80
+    7DA210002007FFF0400
+- expected_values:
+    RZ_RPM: -1
+    RZ_TQ: 0
+  response: |-
+    7DA100C6210A17FFF80
+    7DA2100020080000400
+- expected_values:
+    RZ_RPM: 0
+    RZ_TQ: 0
+  response: |-
+    7DA100C6210A1800080
+    7DA2100000080000000
+- expected_values:
+    RZ_RPM: 0
+    RZ_TQ: -0.125
+  response: |-
+    7DA100C6210A1800080
+    7DA21000C007FFF0000
+- expected_values:
+    RZ_RPM: 0
+    RZ_TQ: 1.75
+  response: |-
+    7DA100C6210A1800080
+    7DA210F0200800E0400
+- expected_values:
+    RZ_RPM: 150
+    RZ_TQ: 62.125
+  response: |-
+    7DA100C6210A1809681
+    7DA21FE020081F10400
+- expected_values:
+    RZ_RPM: 1889
+    RZ_TQ: -114.125
+  response: |-
+    7DA100C6210A187617C
+    7DA215602007C6F0400
+- expected_values:
+    RZ_RPM: 3181
+    RZ_TQ: 78.875
+  response: |-
+    7DA100C6210A18C6D82
+    7DA217B0A0382770400
+- expected_values:
+    RZ_RPM: 5778
+    RZ_TQ: 119.875
+  response: |-
+    7DA100C6210A1969283
+    7DA21CE0A0383BF0400
+- expected_values:
+    RZ_RPM: 16225
+    RZ_TQ: 24.75
+  response: |-
+    7DA100C6210A1BF6180
+    7DA21BA0A0280C60400
