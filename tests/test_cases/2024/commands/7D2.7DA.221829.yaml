@@ -1,0 +1,17 @@
+command_id: 7D2.7DA.221829
+test_cases:
+- expected_values:
+    RZ_HVBAT_MAX_T: 7
+  response: 7DA056218293900
+- expected_values:
+    RZ_HVBAT_MAX_T: 8
+  response: 7DA056218293A00
+- expected_values:
+    RZ_HVBAT_MAX_T: 9
+  response: 7DA056218293B00
+- expected_values:
+    RZ_HVBAT_MAX_T: 12
+  response: 7DA056218293E00
+- expected_values:
+    RZ_HVBAT_MAX_T: 13
+  response: 7DA056218293F00

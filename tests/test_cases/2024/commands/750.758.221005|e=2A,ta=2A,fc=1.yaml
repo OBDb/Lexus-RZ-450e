@@ -1,0 +1,73 @@
+command_id: 750.758.221005|e=2A,ta=2A,fc=1
+test_cases:
+- expected_values:
+    RZ_TP_1: null
+    RZ_TP_2: null
+    RZ_TP_3: null
+    RZ_TP_4: null
+  response: |-
+    7582A100D6210050000
+    7582A21000000000000
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 34.54545
+    RZ_TP_2: 34.06061
+    RZ_TP_4: 35.75758
+  response: |-
+    7582A100D62100500A6
+    7582A2100A4000000AB
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 34.78788
+    RZ_TP_2: 34.30303
+    RZ_TP_3: 36.72727
+    RZ_TP_4: 35.75758
+  response: |-
+    7582A100D62100500A7
+    7582A2100A500AF00AB
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 34.78788
+    RZ_TP_2: 34.30303
+    RZ_TP_3: 36.9697
+    RZ_TP_4: 36.24242
+  response: |-
+    7582A100D62100500A7
+    7582A2100A500B000AD
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 35.51515
+    RZ_TP_2: 34.78788
+    RZ_TP_3: 37.45455
+    RZ_TP_4: 36.72727
+  response: |-
+    7582A100D62100500AA
+    7582A2100A700B200AF
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 35.51515
+    RZ_TP_2: 34.78788
+    RZ_TP_3: 37.45455
+    RZ_TP_4: 36.9697
+  response: |-
+    7582A100D62100500AA
+    7582A2100A700B200B0
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 37.21212
+    RZ_TP_2: 35.75758
+    RZ_TP_3: 38.90909
+    RZ_TP_4: 37.69697
+  response: |-
+    7582A100D62100500B1
+    7582A2100AB00B800B3
+    7582A22000000000000
+- expected_values:
+    RZ_TP_1: 37.21212
+    RZ_TP_2: 36.24242
+    RZ_TP_3: 38.90909
+    RZ_TP_4: 37.93939
+  response: |-
+    7582A100D62100500B1
+    7582A2100AD00B800B4
+    7582A22000000000000
