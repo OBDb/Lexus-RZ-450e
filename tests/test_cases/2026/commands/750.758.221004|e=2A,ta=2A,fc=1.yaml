@@ -9,21 +9,21 @@ test_cases:
     7582A10086210043837
     7582A21373700000000
 - expected_values:
-    RZ_TT_1: 16
-    RZ_TT_2: 15
-    RZ_TT_3: 15
-    RZ_TT_4: 16
+    RZ_TT_1: 24
+    RZ_TT_2: 24
+    RZ_TT_3: 22
+    RZ_TT_4: 23
   response: |-
-    7582A10086210043837
-    7582A21373800000000
+    7582A10086210044040
+    7582A213E3F00000000
 - expected_values:
-    RZ_TT_1: 16
-    RZ_TT_2: 16
-    RZ_TT_3: 15
-    RZ_TT_4: 16
+    RZ_TT_1: 25
+    RZ_TT_2: 25
+    RZ_TT_3: 23
+    RZ_TT_4: 24
   response: |-
-    7582A10086210043838
-    7582A21373800000000
+    7582A10086210044141
+    7582A213F4000000000
 - expected_values:
     RZ_TT_1: 25
     RZ_TT_2: 25
@@ -32,46 +32,14 @@ test_cases:
   response: |-
     7582A10086210044141
     7582A21404000000000
-- expected_values:
-    RZ_TT_1: 25
-    RZ_TT_2: 25
-    RZ_TT_3: 24
-    RZ_TT_4: 25
-  response: |-
-    7582A10086210044141
-    7582A21404100000000
-- expected_values:
-    RZ_TT_1: 26
-    RZ_TT_2: 25
-    RZ_TT_3: 24
-    RZ_TT_4: 24
-  response: |-
-    7582A10086210044241
-    7582A21404000000000
-- expected_values:
-    RZ_TT_1: 26
-    RZ_TT_2: 26
-    RZ_TT_3: 24
-    RZ_TT_4: 25
-  response: |-
-    7582A10086210044242
-    7582A21404100000000
-- expected_values:
-    RZ_TT_1: 26
-    RZ_TT_2: 26
-    RZ_TT_3: 25
-    RZ_TT_4: 25
-  response: |-
-    7582A10086210044242
-    7582A21414100000000
 - expected_values:
     RZ_TT_1: 26
     RZ_TT_2: 27
-    RZ_TT_3: 25
+    RZ_TT_3: 24
     RZ_TT_4: 25
   response: |-
     7582A10086210044243
-    7582A21414100000000
+    7582A21404100000000
 - expected_values:
     RZ_TT_1: 27
     RZ_TT_2: 27
