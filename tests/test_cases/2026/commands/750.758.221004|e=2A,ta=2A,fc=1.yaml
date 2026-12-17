@@ -1,6 +1,12 @@
 command_id: 750.758.221004|e=2A,ta=2A,fc=1
 test_cases:
 - expected_values:
+    RZ_TT_2: 18
+    RZ_TT_3: 17
+  response: |-
+    7582A1008621004003A
+    7582A21390000000000
+- expected_values:
     RZ_TT_1: 9
     RZ_TT_2: 9
     RZ_TT_3: 9
@@ -8,14 +14,6 @@ test_cases:
   response: |-
     7582A10086210043131
     7582A21313100000000
-- expected_values:
-    RZ_TT_1: 14
-    RZ_TT_2: 12
-    RZ_TT_3: 13
-    RZ_TT_4: 24
-  response: |-
-    7582A10086210043634
-    7582A21354000000000
 - expected_values:
     RZ_TT_1: 22
     RZ_TT_2: 21
