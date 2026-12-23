@@ -7,21 +7,21 @@ test_cases:
     7582A1008621004003A
     7582A21390000000000
 - expected_values:
-    RZ_TT_1: 9
-    RZ_TT_2: 9
-    RZ_TT_3: 9
+    RZ_TT_1: 6
+    RZ_TT_2: 6
+    RZ_TT_3: 6
+    RZ_TT_4: 7
+  response: |-
+    7582A10086210042E2E
+    7582A212E2F00000000
+- expected_values:
+    RZ_TT_1: 10
+    RZ_TT_2: 10
+    RZ_TT_3: 8
     RZ_TT_4: 9
   response: |-
-    7582A10086210043131
-    7582A21313100000000
-- expected_values:
-    RZ_TT_1: 22
-    RZ_TT_2: 21
-    RZ_TT_3: 20
-    RZ_TT_4: 23
-  response: |-
-    7582A10086210043E3D
-    7582A213C3F00000000
+    7582A10086210043232
+    7582A21303100000000
 - expected_values:
     RZ_TT_1: 25
     RZ_TT_2: 25
