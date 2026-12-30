@@ -39,6 +39,12 @@ test_cases:
     7582A10086210043232
     7582A21303100000000
 - expected_values:
+    RZ_TT_1: 13
+    RZ_TT_3: 13
+  response: |-
+    7582A10086210043500
+    7582A21350000000000
+- expected_values:
     RZ_TT_1: 22
     RZ_TT_2: 11
     RZ_TT_3: 24
